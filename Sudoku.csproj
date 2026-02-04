@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\GameOver.jpg" />
+    <None Remove="Images\skn.png" />
+    <None Remove="Images\SudokuKillerN.png" />
+    <None Remove="Views\sk_.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\GameOver.jpg" />
+    <Resource Include="Images\skn.png" />
+    <Resource Include="Images\SudokuKiller.png" />
+    <Resource Include="Images\SudokuKillerN.png" />
+  </ItemGroup>
+
+</Project>
